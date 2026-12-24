@@ -24,7 +24,7 @@ orologio  →  telefono  →  ponte di casa  →  LeapMotor Mate  →  cloud Lea
 
 Il codice (app per telefono e orologio, ponte, questa guida) è qui: https://github.com/frizzo/leapmotor-b10-wear (licenza MIT).
 
-Il progetto di base è **LeapMotor Mate** di ProtossBlaster (https://github.com/ProtossBlaster/leapmotor-mate), un "TeslaMate per Leapmotor" open source (AGPL-3.0). Senza il suo lavoro questa guida non esisterebbe. Io l'ho scoperto grazie a un gruppo Facebook dedicato alla B10.
+Il progetto di base è **LeapMotor Mate** di ProtossBlaster (https://github.com/ProtossBlaster/leapmotor-mate), un "TeslaMate per Leapmotor" open source (AGPL-3.0). Senza il suo lavoro questa guida non esisterebbe.
 
 ## 2. Cosa ti serve
 
@@ -261,4 +261,3 @@ Un comando può impiegare fino a circa un minuto: passa dal cloud Leapmotor.
 ## Crediti
 
 - **LeapMotor Mate** di ProtossBlaster: https://github.com/ProtossBlaster/leapmotor-mate (AGPL-3.0).
-- Il gruppo Facebook della B10, dove l'ho conosciuto.
