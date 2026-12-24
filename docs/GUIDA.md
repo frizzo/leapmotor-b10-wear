@@ -22,6 +22,8 @@ orologio  →  telefono  →  ponte di casa  →  LeapMotor Mate  →  cloud Lea
 - **Ponte → Mate:** il ponte inoltra il comando a **LeapMotor Mate** e legge lo stato dell'auto dal suo database. Mate gestisce già i dettagli difficili con il cloud Leapmotor.
 - **Mate → auto:** Mate parla con il cloud Leapmotor, come fa l'app ufficiale.
 
+Il codice (app per telefono e orologio, ponte, questa guida) è qui: https://github.com/frizzo/leapmotor-b10-wear (licenza MIT).
+
 Il progetto di base è **LeapMotor Mate** di ProtossBlaster (https://github.com/ProtossBlaster/leapmotor-mate), un "TeslaMate per Leapmotor" open source (AGPL-3.0). Senza il suo lavoro questa guida non esisterebbe. Io l'ho scoperto grazie a un gruppo Facebook dedicato alla B10.
 
 ## 2. Cosa ti serve
@@ -154,7 +156,7 @@ Questi due file di servizio sono esempi: sul mio Mac uso launchd con uno script 
 
 ## 6. Passo 4: compilare le due app
 
-Nel repository trovi la cartella `android/` con un progetto Android che contiene **due app**: `mobile` (telefono) e `wear` (orologio). Hanno lo stesso nome di pacchetto (`it.numa.b10`): serve perché i due possano parlarsi.
+Nel repository GitHub trovi la cartella `android/` con un progetto Android che contiene **due app**: `mobile` (telefono) e `wear` (orologio). Hanno lo stesso nome di pacchetto (`it.numa.b10`): serve perché i due possano parlarsi.
 
 ### Con Android Studio (consigliato)
 
